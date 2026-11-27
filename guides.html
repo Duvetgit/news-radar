@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agent 教程 · 新闻雷达</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="guides">
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="main">
+    <header class="topbar">
+      <div class="page-head">
+        <h1>Agent 教程</h1>
+        <p>目标是：刷到这个站的人，能照着在自己电脑上跑起来，而不是只能看</p>
+      </div>
+    </header>
+
+    <section class="page-card">
+      <h2>1. 把新闻雷达装到你的电脑</h2>
+      <p>先安装 Claude Code（按官网说明选择 Windows / macOS / Linux），然后把这个 skill 放进你的用户目录：</p>
+      <pre><code># Windows 默认位置
+C:\Users\你的用户名\.claude\skills\news-radar\
+
+# macOS / Linux
+~/.claude/skills/news-radar/</code></pre>
+      <p>目录里至少有这三个文件：</p>
+      <pre><code>SKILL.md        # 告诉 Claude 什么时候、怎么用
+radar.py        # 抓取 + 筛选 + 生成 Markdown
+config.json     # 数据源、关键词权重、兴趣标签</code></pre>
+      <p>然后在 Claude Code 里输入 <code>/news-radar</code>，或者说“跑一下今天的新闻雷达”。</p>
+      <p>不想用 Claude Code 也可以直接跑脚本：</p>
+      <pre><code>python radar.py --today      # 严格只看今天
+python radar.py --days 3     # 最近三天
+python radar.py --topic 专利代理师 --days 30</code></pre>
+      <p>脚本只依赖 Python 标准库，不需要装 requests、不用 API Key。</p>
+    </section>
+
+    <section class="page-card">
+      <h2>2. 每天 21:00 自动推到微信</h2>
+      <p>推送用 Server酱（个人微信服务号），免费额度每天 5 条，日报 1 条足够：</p>
+      <ol>
+        <li>打开 <a href="https://sct.ftqq.com/" target="_blank" rel="noopener">sct.ftqq.com</a>，微信扫码登录，拿到 SendKey；</li>
+        <li>在 skill 目录新建 <code>config.local.json</code>：</li>
+      </ol>
+      <pre><code>{
+  "push": {
+    "channel": "serverchan",
+    "sendkey": "SCT你的SendKey"
+  }
+}</code></pre>
+      <p>先测一条：</p>
+      <pre><code>python radar.py --test-push</code></pre>
+      <p>Windows 用“任务计划程序”每天 21:00 运行 <code>run-daily.cmd</code>；
+        macOS / Linux 用 cron 或 systemd timer。密钥只放在本地，别提交到 GitHub。</p>
+    </section>
+
+    <section class="page-card">
+      <h2>3. 手机远控电脑（可选）</h2>
+      <p>如果想在课上用手机跑电脑上的 Claude Code，需要三样东西：</p>
+      <ul>
+        <li><strong>Tailscale</strong>：电脑和手机加入同一个虚拟局域网，不暴露公网端口；</li>
+        <li><strong>Windows OpenSSH Server</strong>：电脑开启 sshd，用密钥登录；</li>
+        <li><strong>手机 SSH 客户端</strong>：ServerBox / Termius 等，保存私钥后连接。</li>
+      </ul>
+      <p>两个常见坑：安卓同时只能开一个 VPN，开梯子会把 Tailscale 顶掉；
+        首次连接要在手机上确认 host key，选 abort 就连不上。</p>
+      <p>教程还在补截图和命令，先把结构放出来。</p>
+    </section>
+
+    <section class="page-card">
+      <h2>4. 自己加一个板块</h2>
+      <p>编辑 <code>config.json</code> 里的 <code>feeds</code> 和 <code>weights</code>，
+        再在 <code>radar.py</code> 里加一个 RSS/JSON 解析函数即可。
+        原则：优先官方源、保留原文链接、只存标题和短摘要。</p>
+      <p>欢迎把你的源和踩坑记录发到 GitHub issue，我会挑稳定的合进来。</p>
+    </section>
+
+    <footer class="site-foot">
+      教程默认以 Windows 为例；macOS / Linux 只需把路径和定时任务换成对应写法。
+    </footer>
+  </main>
+</div>
+<script src="assets/shell.js"></script>
+</body>
+</html>

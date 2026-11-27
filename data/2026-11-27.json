@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-27",
+  "generated_at": "2026-11-27T10:14:59.264722+08:00",
+  "sections": {
+    "politics": [
+      {
+        "title": "我国发布《新一代通信网建设实施方案》",
+        "url": "https://www.gov.cn/yaowen/liebiao/202611/content_7087412.htm",
+        "date": "2026-11-26",
+        "source": "中国政府网",
+        "desc": "工业和信息化部、国家网信办、国家发展改革委近日印发《新一代通信网建设实施方案》。实施方案明确，到2030年，建成覆盖完善、性能领先的新一代通信网。适时开展6G网络建设，5G-A、万兆光网实现重点区域部署应用，基础网络发展水平持续领先。低轨卫星互联网系统基本建成，频轨资源开发利用水平大幅提升，空间网络…",
+        "tag": "国内要闻",
+        "relevance": null
+      },
+      {
+        "title": "2名意籍工程师遇袭身亡，中东冲突波及到了普通欧洲民众",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-27/10738507.shtml",
+        "date": "2026-11-27",
+        "source": "中新网",
+        "desc": "突发袭击！伊朗、科威特、德国与意大利四国卷入同一场风波，2名工程师遇袭身亡，中东冲突波及到了普通欧洲民众｜国际早察",
+        "tag": "国际",
+        "relevance": null
+      }
+    ],
+    "economy": [
+      {
+        "title": "11月27日央行开展7940亿元隔夜逆回购操作",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-27/10738525.shtml",
+        "date": "2026-11-27",
+        "source": "中新网",
+        "desc": "中新网11月27日电 2026年11月27日中国人民银行以固定利率、数量招标方式开展了7940亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
+        "tag": "经济",
+        "relevance": null
+      },
+      {
+        "title": "国家统计局：1-10月份规模以上工业企业利润保持较快增长",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-27/10738543.shtml",
+        "date": "2026-11-27",
+        "source": "中新网",
+        "desc": "中新网11月27日电 据国家统计局网站消息，国家统计局工业司首席统计师于卫宁就2026年1—10月份工业企业利润数据进行解读。于卫宁表示，1—10月份，全国工业生产总体平稳，新动能快速成长，带动规模以上工业企业利润同比增长16.0%，较1—9月份加快0.5个百分点，今年以来继续保持两位数增长。从三大…",
+        "tag": "经济",
+        "relevance": null
+      }
+    ],
+    "ai": [
+      {
+        "title": "实测支付宝 SkillPay：手把手教你怎么把 Skill 挂上去卖钱",
+        "url": "https://aihot.news/items/cdkswjz368inpelrz3f52rekx",
+        "date": "2026-11-27",
+        "source": "AIHOT",
+        "desc": "作者完整实测支付宝 SkillPay 平台的 Skill 变现流程，该平台7月上线，支持买断和订阅两种售卖模式。买断制将 Skill 完整内容交付本地，订阅制把 Skill 保留在云端沙盒中、Agent 看不到明文；买断定价 0.01-50 元，订阅按周月季度收费上限 50 元，免费试用最低 5 次…",
+        "tag": "AI",
+        "relevance": null
+      },
+      {
+        "title": "Philipp Schmid 撰文解释为何在 Skills 与 CLI 兴起后仍更看好 MCP",
+        "url": "https://aihot.news/items/jcdfpftbam647yhc210dbace9",
+        "date": "2026-11-26",
+        "source": "AIHOT",
+        "desc": "Philipp Schmid 撰文解释为何在 Skills 和 CLI 流行后依然看好 MCP：Linear 和 Notion 的 agent 每周创建约 240 万条 issue 和页面，Atlassian 每天 MCP 工具调用超 500 万次，其中 44% 用户来自软件团队之外，Notion…",
+        "tag": "AI",
+        "relevance": null
+      }
+    ]
+  },
+  "errors": []
+}

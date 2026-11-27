@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>更新日志 · 新闻雷达</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="changelog">
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="main">
+    <header class="topbar">
+      <div class="page-head">
+        <h1>更新日志</h1>
+        <p>把“做了什么、为什么做、踩了什么坑”记下来，比只放成品更有用</p>
+      </div>
+    </header>
+
+    <section class="page-card">
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">2026-11-27</div>
+          <h3>新闻雷达 v1 + 网站骨架</h3>
+          <p>
+            skill 上线：政治（中国政府网要闻/政策）、经济（中新网财经）、AI（AIHOT）各 2 条；
+            Server酱 个人微信推送打通；Windows 任务计划每天 21:00 自动运行；
+            网站骨架完成（精选 / 归档 / 模型榜 / Agent 教程 / 更新日志）。
+          </p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026-11-26</div>
+          <h3>手机远控电脑打通</h3>
+          <p>
+            Tailscale + Windows OpenSSH + ServerBox，手机可以 SSH 到电脑跑终端；
+            踩坑：安卓开梯子会顶掉 Tailscale，Termius 首次 host key 确认卡住。
+          </p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026-11-08</div>
+          <h3>加拿大一枝黄花 YOLO 数据集重建</h3>
+          <p>
+            合并 424 对图片、清理标签，重建训练/验证/测试集；
+            YOLO26n 与 YOLOv8n 对比评测，记录域适配和碎框合并的坑。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-card">
+      <h2>接下来打算做</h2>
+      <ul>
+        <li>网站接入每日 JSON（现在还是 11-27 的样例数据）</li>
+        <li>模型榜先做一手来源导航，再接 1–2 个稳定 API</li>
+        <li>Agent 教程补截图、命令和常见错误</li>
+        <li>归档加关键词搜索和板块筛选</li>
+      </ul>
+    </section>
+
+    <footer class="site-foot">
+      详细 commit 记录会在 GitHub 仓库里；这里只记对读者有意义的变化。
+    </footer>
+  </main>
+</div>
+<script src="assets/shell.js"></script>
+</body>
+</html>

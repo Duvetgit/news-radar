@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>模型榜 · 新闻雷达</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="models">
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="main">
+    <header class="topbar">
+      <div class="page-head">
+        <h1>模型榜</h1>
+        <p>先做“榜单导航”，再做聚合；每个数字都要能点回原始来源</p>
+      </div>
+    </header>
+
+    <section class="page-card">
+      <h2>先回答一个关键问题：能不能直接搬 AIHOT 的榜？</h2>
+      <p>
+        <strong>不建议整张搬运。</strong> AIHOT 的模型榜是它自己的编辑/聚合产品，
+        直接复制既可能涉及版权和授权问题，也会在它调整口径时让你这边数据失真。
+        更稳的做法是：
+      </p>
+      <ul>
+        <li><strong>链接可以</strong>：在“模型榜”页面放一个“AIHOT 榜单”入口，注明来源，这是正常引用。</li>
+        <li><strong>数字不要抄</strong>：排名、分数、更新时间都从一手来源取，并在旁边标注“来源 + 抓取日期”。</li>
+        <li><strong>先导航后聚合</strong>：第一版只列官方榜单入口，等接口稳定再抓成表格。</li>
+      </ul>
+    </section>
+
+    <section class="page-card">
+      <h2>候选一手来源</h2>
+      <p>这些站点本身就是榜单的发布方，引用时保留出处和链接即可：</p>
+      <table class="table">
+        <thead>
+          <tr><th>榜单</th><th>看什么</th><th>接入方式</th><th>状态</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a href="https://lmarena.ai/" target="_blank" rel="noopener">LMArena</a></td>
+            <td>人类偏好 Elo，聊天模型对比</td>
+            <td>官方页面 / 公开数据</td>
+            <td><span class="badge">待接入</span></td>
+          </tr>
+          <tr>
+            <td><a href="https://artificialanalysis.ai/" target="_blank" rel="noopener">Artificial Analysis</a></td>
+            <td>综合质量、速度、价格</td>
+            <td>官方页面 / API</td>
+            <td><span class="badge">待接入</span></td>
+          </tr>
+          <tr>
+            <td><a href="https://openrouter.ai/rankings" target="_blank" rel="noopener">OpenRouter Rankings</a></td>
+            <td>真实调用量、开发者用脚投票</td>
+            <td>官方 API / 页面</td>
+            <td><span class="badge">待接入</span></td>
+          </tr>
+          <tr>
+            <td><a href="https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard" target="_blank" rel="noopener">Hugging Face Open LLM Leaderboard</a></td>
+            <td>开源模型基准</td>
+            <td>公开数据集</td>
+            <td><span class="badge">待接入</span></td>
+          </tr>
+          <tr>
+            <td><a href="https://www.superclueai.com/" target="_blank" rel="noopener">SuperCLUE</a></td>
+            <td>中文能力评测</td>
+            <td>官方页面</td>
+            <td><span class="badge">待接入</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="margin-top:16px">
+        路线：<strong>v1 只做入口导航</strong>（每个榜单一张卡片，显示“最近更新 + 前往原榜”）；
+        v2 再选 1–2 个有稳定 API 的源做表格；每次抓取都把来源和日期写进数据里。
+      </p>
+    </section>
+
+    <section class="page-card">
+      <h2>为什么先不做“大而全”的榜</h2>
+      <p>
+        模型榜的维护成本比新闻高得多：口径经常变、模型每周上新、不同榜单结论相反。
+        先用链接把读者送到一手来源，等你有精力每周更新一次，再考虑做聚合表。
+        这也是“慢慢增加内容”的正确顺序：<strong>先有可信入口，再有自己的加工</strong>。
+      </p>
+    </section>
+
+    <footer class="site-foot">
+      榜单数据版权归各发布方；本站聚合时会在每条数据旁标注来源与抓取日期。
+    </footer>
+  </main>
+</div>
+<script src="assets/shell.js"></script>
+</body>
+</html>

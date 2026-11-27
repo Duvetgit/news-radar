@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>数据源与说明 · 新闻雷达</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="about">
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="main">
+    <header class="topbar">
+      <div class="page-head">
+        <h1>数据源与说明</h1>
+        <p>这是一个个人维护的中文新闻雷达，不是通讯社，也不是实时新闻站</p>
+      </div>
+    </header>
+
+    <section class="page-card">
+      <h2>它是什么</h2>
+      <p>
+        每天固定时间抓取几个官方/半官方信息源，按“政治 / 经济 / AI 科技”各挑 1–2 条，
+        目标是在手机上用一分钟扫完，并且每个条目都能点回原文。
+      </p>
+      <p>
+        它不是“全量新闻”，也不追求抢首发；更重要的是<strong>稳定、可追溯、少噪音</strong>。
+      </p>
+    </section>
+
+    <section class="page-card">
+      <h2>数据源</h2>
+      <table class="table">
+        <thead><tr><th>板块</th><th>来源</th><th>用途</th></tr></thead>
+        <tbody>
+          <tr><td>政治 · 国内</td><td><a href="https://www.gov.cn/" target="_blank" rel="noopener">中国政府网</a>「要闻最新」「最新政策」</td><td>国务院会议、部委政策、国家大事</td></tr>
+          <tr><td>政治 · 国际</td><td><a href="https://www.chinanews.com.cn/" target="_blank" rel="noopener">中新网</a>国际 RSS</td><td>国际大事、冲突、外交</td></tr>
+          <tr><td>经济</td><td>中新网财经 RSS</td><td>宏观、贸易、消费、央行相关</td></tr>
+          <tr><td>AI 科技</td><td><a href="https://aihot.news/" target="_blank" rel="noopener">AIHOT</a></td><td>过去 24 小时 AI 精选（链接指向 AIHOT 详情页）</td></tr>
+        </tbody>
+      </table>
+      <p style="margin-top:14px">
+        排序不是“全网热度”，而是关键词权重 + 时效性 + 来源优先级的结果；
+        权重在 <code>config.json</code> 里，随时可改。
+      </p>
+    </section>
+
+    <section class="page-card">
+      <h2>怎么更新</h2>
+      <p>
+        本机 Python 脚本每天 21:00 运行一次：抓取 → 筛选 → 生成 Markdown → 推到微信。
+        网站数据目前先用 2026-11-27 的样例；下一步会把每日 JSON 自动写进 <code>data/</code>，
+        再由静态站渲染，不需要服务器。
+      </p>
+      <p>
+        为什么不买服务器：抓取在本地做，展示用 GitHub Pages / Cloudflare Pages，
+        免费、稳定、没有运维；数据源在国内，本地抓也比海外云函数稳。
+      </p>
+    </section>
+
+    <section class="page-card">
+      <h2>版权与隐私</h2>
+      <ul>
+        <li>只保留<strong>标题、短摘要、原文链接</strong>，不转载全文；版权归原作者/媒体所有。</li>
+        <li>每一条都给出原文链接，读者应回到原站阅读和核对。</li>
+        <li>本站是静态页面，不采集访客信息、不设登录、不放广告。</li>
+        <li>模型榜等后续板块会标注来源和抓取日期，不把他人榜单当作自己的数据。</li>
+      </ul>
+    </section>
+
+    <section class="page-card">
+      <h2>技术栈</h2>
+      <p>
+        Python 标准库（抓取/解析/推送） + 纯 HTML/CSS/JS（展示） + GitHub Pages（托管）。
+        没有数据库、没有后端、没有第三方统计。
+      </p>
+      <p>
+        源码与更新记录会放在 GitHub（链接待补）。想加板块、换源、报错，欢迎提 issue。
+      </p>
+    </section>
+
+    <footer class="site-foot">
+      最后更新：2026-11-27 · 个人项目，不代表任何机构立场。
+    </footer>
+  </main>
+</div>
+<script src="assets/shell.js"></script>
+</body>
+</html>
