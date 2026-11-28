@@ -1,63 +1,63 @@
 {
   "date": "2026-11-27",
-  "generated_at": "2026-11-27T10:14:59.264722+08:00",
+  "generated_at": "2026-11-27T21:00:01.251340+08:00",
   "sections": {
     "politics": [
       {
-        "title": "我国发布《新一代通信网建设实施方案》",
-        "url": "https://www.gov.cn/yaowen/liebiao/202611/content_7087412.htm",
-        "date": "2026-11-26",
+        "title": "李强主持召开国务院常务会议 听取推动高质量发展综合督查情况汇报等",
+        "url": "https://www.gov.cn/yaowen/liebiao/202611/content_7087445.htm",
+        "date": "2026-11-27",
         "source": "中国政府网",
-        "desc": "工业和信息化部、国家网信办、国家发展改革委近日印发《新一代通信网建设实施方案》。实施方案明确，到2030年，建成覆盖完善、性能领先的新一代通信网。适时开展6G网络建设，5G-A、万兆光网实现重点区域部署应用，基础网络发展水平持续领先。低轨卫星互联网系统基本建成，频轨资源开发利用水平大幅提升，空间网络…",
+        "desc": "国务院总理李强11月27日主持召开国务院常务会议，听取推动高质量发展综合督查情况汇报，研究持续深化资本市场投融资综合改革工作，听取国家标准体系建设情况汇报，审议通过《生产安全事故隐患排查治理条例（草案）》。",
         "tag": "国内要闻",
         "relevance": null
       },
       {
-        "title": "2名意籍工程师遇袭身亡，中东冲突波及到了普通欧洲民众",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-27/10738507.shtml",
+        "title": "美国大幅上修GDP至4.3%，特朗普“炮轰”商务部",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-27/10738625.shtml",
         "date": "2026-11-27",
         "source": "中新网",
-        "desc": "突发袭击！伊朗、科威特、德国与意大利四国卷入同一场风波，2名工程师遇袭身亡，中东冲突波及到了普通欧洲民众｜国际早察",
+        "desc": "美国大幅上修GDP至4.3%，特朗普“炮轰”商务部：为什么不早说？这是一个“创纪录的重大错误”",
         "tag": "国际",
         "relevance": null
       }
     ],
     "economy": [
       {
-        "title": "11月27日央行开展7940亿元隔夜逆回购操作",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-27/10738525.shtml",
+        "title": "央行发布人民币存贷款利率管理新规：不再对罚息利率区间进行具体规定",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-27/10738946.shtml",
         "date": "2026-11-27",
         "source": "中新网",
-        "desc": "中新网11月27日电 2026年11月27日中国人民银行以固定利率、数量招标方式开展了7940亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
+        "desc": "今天，中国人民银行有关部门负责人就 《人民币存贷款利率管理规定》答记者问。",
         "tag": "经济",
         "relevance": null
       },
       {
-        "title": "国家统计局：1-10月份规模以上工业企业利润保持较快增长",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-27/10738543.shtml",
+        "title": "央行：将着手研究第三方平台等相关配套安排 保障大额存单转让有序开展",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-27/10738948.shtml",
         "date": "2026-11-27",
         "source": "中新网",
-        "desc": "中新网11月27日电 据国家统计局网站消息，国家统计局工业司首席统计师于卫宁就2026年1—10月份工业企业利润数据进行解读。于卫宁表示，1—10月份，全国工业生产总体平稳，新动能快速成长，带动规模以上工业企业利润同比增长16.0%，较1—9月份加快0.5个百分点，今年以来继续保持两位数增长。从三大…",
+        "desc": "中国人民银行有关部门负责人就《大额存单管理办法》答记者问。",
         "tag": "经济",
         "relevance": null
       }
     ],
     "ai": [
       {
-        "title": "实测支付宝 SkillPay：手把手教你怎么把 Skill 挂上去卖钱",
-        "url": "https://aihot.news/items/cdkswjz368inpelrz3f52rekx",
+        "title": "Antigravity 实用技巧：在 GEMINI.md 加一句话让模型边干活边汇报",
+        "url": "https://aihot.news/items/tiqf353lek6sib8ktn8uvc6nc",
         "date": "2026-11-27",
         "source": "AIHOT",
-        "desc": "作者完整实测支付宝 SkillPay 平台的 Skill 变现流程，该平台7月上线，支持买断和订阅两种售卖模式。买断制将 Skill 完整内容交付本地，订阅制把 Skill 保留在云端沙盒中、Agent 看不到明文；买断定价 0.01-50 元，订阅按周月季度收费上限 50 元，免费试用最低 5 次…",
+        "desc": "卡兹克分享一个 Antigravity 使用技巧，针对模型长时间闷头干活不输出信息的问题，只需在 GEMINI.md 中加一句话，要求动手前说要做什么、有发现、换方向、卡住或连干四五步时再说一句，即可获得类似 Claude 或 Codex 那种实时汇报进度的交互体验。",
         "tag": "AI",
         "relevance": null
       },
       {
-        "title": "Philipp Schmid 撰文解释为何在 Skills 与 CLI 兴起后仍更看好 MCP",
-        "url": "https://aihot.news/items/jcdfpftbam647yhc210dbace9",
-        "date": "2026-11-26",
+        "title": "Dragos 调查称 MiniMax 在用户请求不存储的情况下仍打开提示词中的私有链接",
+        "url": "https://aihot.news/items/v5fxjqr2vapkk9vn1j9a8ke96",
+        "date": "2026-11-27",
         "source": "AIHOT",
-        "desc": "Philipp Schmid 撰文解释为何在 Skills 和 CLI 流行后依然看好 MCP：Linear 和 Notion 的 agent 每周创建约 240 万条 issue 和页面，Atlassian 每天 MCP 工具调用超 500 万次，其中 44% 用户来自软件团队之外，Notion…",
+        "desc": "据美国安全公司 Dragos，MiniMax 收集并打开了用户提示词中的私有链接，即便用户要求不存储数据。",
         "tag": "AI",
         "relevance": null
       }
