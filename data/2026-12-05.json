@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T21:00:03.034563+08:00",
+  "sections": {
+    "politics": [
+      {
+        "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+        "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+        "date": "2026-12-02",
+        "source": "中国政府网",
+        "desc": "主要目标是：到2030年，九年义务教育优质均衡水平显著提升，免费教育范围稳步扩大，普通高中学位供给持续增加，人民群众教育满意度和获得感显著提升；到2035年，基本公共教育服务能力进一步提升，基础教育普及水平和质量稳居世界前列，公平优质、充满活力、中国特色、世界领先的高质量基础教育体系全面建成。",
+        "tag": "国内政策",
+        "relevance": null
+      },
+      {
+        "title": "特朗普宣布：美国常驻联合国代表将出任白宫新闻秘书",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743273.shtml",
+        "date": "2026-12-05",
+        "source": "中新网",
+        "desc": "中新网12月5日电 据美联社、《华盛顿邮报》等美媒报道，美国总统特朗普4日宣布，美国常驻联合国代表迈克尔·华尔兹将出任白宫新闻秘书。",
+        "tag": "国际",
+        "relevance": null
+      }
+    ],
+    "economy": [
+      {
+        "title": "从道地药材到全球市场：中医药供应链国际合作大会聚焦跨境协同",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743476.shtml",
+        "date": "2026-12-05",
+        "source": "中新网",
+        "desc": "中新网太原12月5日电 (记者 杨静 范丽芳)中医药供应链国际合作大会5日在山西太原召开。作为2026中药供应链博览会的重要主场活动，本次大会以“链路共通·健康共筑·价值共创”为主题，搭建起政府、高校、行业协会、企业与海外驻华机构互联互通的中医药供应链合作交流平台。",
+        "tag": "经济",
+        "relevance": null
+      },
+      {
+        "title": "何立峰同法国经济、财政和工业、能源与数字主权部部长莱斯屈尔举行视频通话",
+        "url": "https://www.jiemian.com/article/15412839.html",
+        "date": "2026-12-05",
+        "source": "界面新闻",
+        "desc": "",
+        "tag": "经济",
+        "relevance": null
+      }
+    ],
+    "ai": [
+      {
+        "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
+        "url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
+        "date": "2026-12-05",
+        "source": "AIHOT",
+        "desc": "彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。",
+        "tag": "AI",
+        "relevance": "行业：AI/数据方向"
+      },
+      {
+        "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
+        "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
+        "date": "2026-12-05",
+        "source": "AIHOT",
+        "desc": "Ado Kukic 介绍 Claude 上下文管理的两行改动：添加 tool_search_tool_bm25_20251119（自然语言查询）或其 regex 变体，并对很少用的工具设置 defer_loading: true。",
+        "tag": "AI",
+        "relevance": null
+      }
+    ]
+  },
+  "errors": []
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T22:23:58.554264+08:00",
+  "sections": {
+    "politics": [],
+    "economy": [],
+    "ai": []
+  },
+  "errors": [
+    "中国政府网·政策：<urlopen error [Errno 11001] getaddrinfo failed>",
+    "中国政府网·要闻：<urlopen error [Errno 11001] getaddrinfo failed>",
+    "中新网：<urlopen error [Errno 11001] getaddrinfo failed>",
+    "中新网：<urlopen error [Errno 11001] getaddrinfo failed>",
+    "中新网：<urlopen error [Errno 11001] getaddrinfo failed>",
+    "界面新闻：<urlopen error [Errno 11001] getaddrinfo failed>",
+    "国家统计局：<urlopen error [Errno 11001] getaddrinfo failed>",
+    "AIHOT：<urlopen error [Errno 11001] getaddrinfo failed>"
+  ]
+}
