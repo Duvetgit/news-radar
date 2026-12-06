@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T21:00:03.018664+08:00",
+  "sections": {
+    "politics": [
+      {
+        "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+        "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+        "date": "2026-12-02",
+        "source": "中国政府网",
+        "desc": "主要目标是：到2030年，九年义务教育优质均衡水平显著提升，免费教育范围稳步扩大，普通高中学位供给持续增加，人民群众教育满意度和获得感显著提升；到2035年，基本公共教育服务能力进一步提升，基础教育普及水平和质量稳居世界前列，公平优质、充满活力、中国特色、世界领先的高质量基础教育体系全面建成。",
+        "tag": "国内政策",
+        "relevance": null
+      },
+      {
+        "title": "伊朗称美军误击己方F-16战机 美方尚未证实",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743556.shtml",
+        "date": "2026-12-06",
+        "source": "中新网",
+        "desc": "据伊朗伊斯兰共和国广播电视台报道，伊朗武装部队哈塔姆安比亚中央总部发言人5日表示，在霍尔木兹海峡附近坠毁的美军F-16战斗机系被美军另一架F-16战机发射的导弹击中。目前，美方尚未证实这一说法。",
+        "tag": "国际",
+        "relevance": null
+      }
+    ],
+    "economy": [
+      {
+        "title": "证监会：专项行动以来，已对A股上市公司业财融合现状全面摸底",
+        "url": "https://www.jiemian.com/article/15413835.html",
+        "date": "2026-12-06",
+        "source": "界面新闻",
+        "desc": "专项行动以来，证监会统筹全系统力量分层分类稳步推进相关试点，已对A股上市公司业财融合现状全面摸底。整体看，很多上市公司已启动业财融合建设，但系统建设深度有待逐步提升。专项行动开展后，证监会结合监管执法中发现的问题，督促上市公司加强建设，推动一批可落地、可复制的典型案例。例如，现场检查发现个别上市公司…",
+        "tag": "经济",
+        "relevance": null
+      },
+      {
+        "title": "低空经济敕勒川思客会开幕 共探内蒙古低空经济发展路径",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743700.shtml",
+        "date": "2026-12-06",
+        "source": "中新网",
+        "desc": "中新网呼和浩特12月6日电 (记者 张林虎)6日，主题为“发挥场景优势 守牢安全底线”的2026低空经济敕勒川思客会在呼和浩特开幕，大会为期2天，汇聚了政府、企业、学界力量，搭建智库交流平台，共同探索“十五五”时期内蒙古低空经济高质量发展路径。",
+        "tag": "经济",
+        "relevance": null
+      }
+    ],
+    "ai": [
+      {
+        "title": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
+        "url": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi",
+        "date": "2026-12-06",
+        "source": "AIHOT",
+        "desc": "Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。用户只要要求一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整，全程无需接触 API key，也不需要任何托管…",
+        "tag": "AI",
+        "relevance": null
+      },
+      {
+        "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
+        "url": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
+        "date": "2026-12-06",
+        "source": "AIHOT",
+        "desc": "François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。",
+        "tag": "AI",
+        "relevance": null
+      }
+    ]
+  },
+  "errors": []
+}
