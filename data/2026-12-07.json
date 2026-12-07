@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T21:00:03.344096+08:00",
+  "sections": {
+    "politics": [
+      {
+        "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+        "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+        "date": "2026-12-02",
+        "source": "中国政府网",
+        "desc": "主要目标是：到2030年，九年义务教育优质均衡水平显著提升，免费教育范围稳步扩大，普通高中学位供给持续增加，人民群众教育满意度和获得感显著提升；到2035年，基本公共教育服务能力进一步提升，基础教育普及水平和质量稳居世界前列，公平优质、充满活力、中国特色、世界领先的高质量基础教育体系全面建成。",
+        "tag": "国内政策",
+        "relevance": null
+      },
+      {
+        "title": "美媒：美国拒绝日本增产“爱国者”导弹请求",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744431.shtml",
+        "date": "2026-12-07",
+        "source": "中新网",
+        "desc": "中新网12月7日电 据彭博社当地时间6日报道，美国已拒绝日本增产“爱国者”导弹的请求，并优先保障本国库存。",
+        "tag": "国际",
+        "relevance": null
+      }
+    ],
+    "economy": [
+      {
+        "title": "中消协消费维权年主题调查：以旧换新政策获得消费者较高认可",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744393.shtml",
+        "date": "2026-12-07",
+        "source": "中新网",
+        "desc": "中国消费者协会今天(7日)发布2026年“提升消费品质”消费维权年主题调查结果显示，我国消费环境整体稳中向好，消费市场正从规模扩张向品质提升深度转型。",
+        "tag": "经济",
+        "relevance": null
+      },
+      {
+        "title": "新能源接网告别垫资排队",
+        "url": "https://www.jiemian.com/article/15417819.html",
+        "date": "2026-12-07",
+        "source": "界面新闻",
+        "desc": "电网公平开放划出追责红线，厘清了自然垄断与竞争性市场之间的权责关系。",
+        "tag": "经济",
+        "relevance": null
+      }
+    ],
+    "ai": [
+      {
+        "title": "Anthropic 员工讲解 Claude 聊天内交互式可视化的用法",
+        "url": "https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx",
+        "date": "2026-12-07",
+        "source": "AIHOT",
+        "desc": "Anthropic 开发者关系的 Ado Kukic 讲解 Claude 在聊天中生成的交互式 HTML 可视化：由 Claude 根据问题从零生成、非模板套用，可点击图内元素触发下一步提示，也可直接要求“画成图”“加个滑块”或上传 CSV 让 Claude 出图。",
+        "tag": "AI",
+        "relevance": null
+      },
+      {
+        "title": "Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成",
+        "url": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp",
+        "date": "2026-12-07",
+        "source": "AIHOT",
+        "desc": "Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。",
+        "tag": "AI",
+        "relevance": null
+      }
+    ]
+  },
+  "errors": []
+}
