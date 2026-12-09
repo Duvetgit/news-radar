@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T21:00:03.489027+08:00",
+  "sections": {
+    "politics": [
+      {
+        "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+        "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+        "date": "2026-12-02",
+        "source": "中国政府网",
+        "desc": "主要目标是：到2030年，九年义务教育优质均衡水平显著提升，免费教育范围稳步扩大，普通高中学位供给持续增加，人民群众教育满意度和获得感显著提升；到2035年，基本公共教育服务能力进一步提升，基础教育普及水平和质量稳居世界前列，公平优质、充满活力、中国特色、世界领先的高质量基础教育体系全面建成。",
+        "tag": "国内政策",
+        "relevance": null
+      },
+      {
+        "title": "美国“战争部”更名条款，删了",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745429.shtml",
+        "date": "2026-12-09",
+        "source": "中新网",
+        "desc": "美国国会两党谈判代表8日公布拨款规模达1.15万亿美元的2027财年《国防授权法案》妥协版本。其中显示，共和党政府寻求从法律上把国防部正式更名为“战争部”这一条款已被删除。",
+        "tag": "国际",
+        "relevance": null
+      }
+    ],
+    "economy": [
+      {
+        "title": "前11月四川货物贸易进出口总值突破万亿元 同比增长9.3%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745579.shtml",
+        "date": "2026-12-09",
+        "source": "中新网",
+        "desc": "中新网成都12月9日电 (记者 张浪)9日，成都海关发布统计数据显示，今年前11个月，四川货物贸易进出口总值10213.8亿元，历史同期首次突破万亿元，同比增长9.3%。其中出口5538.2亿元，增长0.5%；进口4675.6亿元，增长21.9%。",
+        "tag": "经济",
+        "relevance": null
+      },
+      {
+        "title": "工商银行：向特定对象发行A股股票获证监会同意注册批复",
+        "url": "https://www.jiemian.com/article/15428180.html",
+        "date": "2026-12-09",
+        "source": "界面新闻",
+        "desc": "",
+        "tag": "经济",
+        "relevance": null
+      }
+    ],
+    "ai": [
+      {
+        "title": "Anthropic 员工演示 Claude artifact 连接应用的使用方式与权限控制",
+        "url": "https://aihot.news/items/mrq0eibgqalokxhfren2xxklk",
+        "date": "2026-12-09",
+        "source": "AIHOT",
+        "desc": "Anthropic 开发者关系员工 Ado 演示 Claude artifact 如何连接外部应用：首次使用时 Claude 会列出将调用的应用和工具并请求批准，可单独关闭某个工具，让看板只能读 Asana 而不能修改，自定义 connector 也支持。",
+        "tag": "AI",
+        "relevance": null
+      },
+      {
+        "title": "OpenRouter 实测 Claude Skills：按需加载如何在三个阶段节省 token",
+        "url": "https://aihot.news/items/blpi5hbslnf3730uzue2zkhhi",
+        "date": "2026-12-09",
+        "source": "AIHOT",
+        "desc": "OpenRouter 用 20 个技能库在 Claude Sonnet 5.5、GPT-6 Luna 和 DeepSeek V4.1 Flash 上测试 Claude Skills 的按需加载机制，180 次运行中按需加载比把全部技能放进 system prompt 减少 91% 到 94% 输入…",
+        "tag": "AI",
+        "relevance": null
+      }
+    ]
+  },
+  "errors": []
+}
