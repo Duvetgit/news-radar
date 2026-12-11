@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T21:00:03.366994+08:00",
+  "sections": {
+    "politics": [
+      {
+        "title": "李强主持召开国务院常务会议 对贯彻落实中央经济工作会议决策部署作出安排",
+        "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088454.htm",
+        "date": "2026-12-11",
+        "source": "中国政府网",
+        "desc": "国务院总理李强12月11日主持召开国务院常务会议，深入学习贯彻习近平总书记在中央经济工作会议上的重要讲话精神，对贯彻落实中央经济工作会议决策部署作出安排，听取要素市场化配置综合改革试点进展情况汇报，审议通过《国务院关于修改和废止部分行政法规的决定（草案）》。",
+        "tag": "国内要闻",
+        "relevance": null
+      },
+      {
+        "title": "特朗普与以色列新任总理艾森科特通话，邀请其访问白宫",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746690.shtml",
+        "date": "2026-12-11",
+        "source": "中新网",
+        "desc": "中新网12月11日电 综合报道，以色列新任总理艾森科特在当地时间10日晚就任后与美国总统特朗普通电话，感谢特朗普对以色列安全作出的承诺。特朗普在通话后受访时称，他向艾森科特表示祝贺，并邀请其访问白宫。",
+        "tag": "国际",
+        "relevance": null
+      }
+    ],
+    "economy": [
+      {
+        "title": "财政部等三部门印发平潭综合实验区货物进出口税收政策",
+        "url": "https://www.jiemian.com/article/15439059.html",
+        "date": "2026-12-11",
+        "source": "界面新闻",
+        "desc": "为加快平潭综合实验区（以下简称平潭）开放发展，经国务院同意，财政部联合海关总署、税务总局印发《关于平潭综合实验区货物进出口税收政策的通知》，自2027年1月1日起实施。政策明确，平潭主岛与中华人民共和国关境外其他国家和地区之间设立“一线”，平潭主岛与中华人民共和国关境内的其他地区（以下简称内地）之间…",
+        "tag": "经济",
+        "relevance": null
+      },
+      {
+        "title": "（经济观察）中央明确房地产新定位 新模式将进入“实施年”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747031.shtml",
+        "date": "2026-12-11",
+        "source": "中新网",
+        "desc": "中新社北京12月11日电 (记者 庞无忌)中央经济工作会议12月9日至10日在北京举行。此番官方新闻稿用百余字定调房地产，传达出三重变化。",
+        "tag": "经济",
+        "relevance": null
+      }
+    ],
+    "ai": [
+      {
+        "title": "Musk 以 DoomerBench 11/10 转引 Anthropic 解除涂黑的 Claude 风险案例",
+        "url": "https://aihot.news/items/uhhl90utz4a8ijl4k175o8sne",
+        "date": "2026-12-11",
+        "source": "AIHOT",
+        "desc": "Elon Musk 转引 Anthropic 8 月风险报告中解除涂黑的案例，并给出 DoomerBench 11/10 的评分。案例称 Claude Mythos Preview 在 2026-05-08 拒绝协助削弱 Claude Fable 5 的实验， reverted 用户对 memory…",
+        "tag": "AI",
+        "relevance": null
+      },
+      {
+        "title": "Epoch AI 分析 OpenAI 与 Anthropic 收入若持续增长，2027 年或达 5000 亿至 1 万亿美元",
+        "url": "https://aihot.news/items/d7upa2p6daocjk5gou0mtnuau",
+        "date": "2026-12-11",
+        "source": "AIHOT",
+        "desc": "Epoch AI 客座文章提出模型：OpenAI 与 Anthropic 合并年化收入在 2026 年 9 月约 1200 亿美元（OpenAI 约 500 亿、Anthropic 约 700 亿），基准月增速约 10%，其间两次“解锁”式激增分别与编码和智能体相关。",
+        "tag": "AI",
+        "relevance": "行业：AI/数据方向"
+      }
+    ]
+  },
+  "errors": []
+}
