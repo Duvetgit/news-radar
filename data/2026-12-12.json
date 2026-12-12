@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T21:00:03.504930+08:00",
+  "sections": {
+    "politics": [
+      {
+        "title": "李强主持召开国务院常务会议 对贯彻落实中央经济工作会议决策部署作出安排",
+        "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088454.htm",
+        "date": "2026-12-11",
+        "source": "中国政府网",
+        "desc": "国务院总理李强12月11日主持召开国务院常务会议，深入学习贯彻习近平总书记在中央经济工作会议上的重要讲话精神，对贯彻落实中央经济工作会议决策部署作出安排，听取要素市场化配置综合改革试点进展情况汇报，审议通过《国务院关于修改和废止部分行政法规的决定（草案）》。",
+        "tag": "国内要闻",
+        "relevance": null
+      },
+      {
+        "title": "全球媒体聚焦 | 美媒：中国加入世贸组织 美国是受益方",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747559.shtml",
+        "date": "2026-12-12",
+        "source": "中新网",
+        "desc": "今年是中国正式加入世界贸易组织(WTO)25周年。2001年12月11日，中国正式成为世贸组织第143个成员。",
+        "tag": "国际",
+        "relevance": null
+      }
+    ],
+    "economy": [
+      {
+        "title": "良好开局看成效|织密扎牢新就业群体权益保障网",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747555.shtml",
+        "date": "2026-12-12",
+        "source": "中新网",
+        "desc": "就业大盘中，新就业群体的分量愈发重要，也是观察民生政策走向的重要窗口。“十五五”开局之年，社会保障、算法治理、报酬休息、维权调解、公共服务多线协同推进，一张兼顾产业发展活力与劳动者基本权益的保障网络不断织密扎牢。",
+        "tag": "经济",
+        "relevance": "就业：应届生政策"
+      },
+      {
+        "title": "定调2027 中国经济这样干丨稳就业如何加力？用好服务业“蓄水池”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747525.shtml",
+        "date": "2026-12-12",
+        "source": "中新网",
+        "desc": "今年的中央经济工作会议提出要加力稳就业、稳企业、稳市场、稳预期，强化就业优先政策。明年的稳就业如何加力？",
+        "tag": "经济",
+        "relevance": "就业：应届生政策"
+      }
+    ],
+    "ai": [
+      {
+        "title": "Anthropic 演示 Claude 后台 computer use：在桌面应用后台工作",
+        "url": "https://aihot.news/items/wh2o9rnwu6cwffg9pmlw568nk",
+        "date": "2026-12-12",
+        "source": "AIHOT",
+        "desc": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 11 天演示 Claude 的 Background computer use 能力。在 macOS 15 或更高版本上，Claude 可在后台窗口操作桌面应用，不打扰前台的指针和键盘，并在接触每个新应用…",
+        "tag": "AI",
+        "relevance": null
+      },
+      {
+        "title": "OpenAI 11 月几乎全部季度目标未达成，仍瞄准 2027 上半年 IPO",
+        "url": "https://aihot.news/items/s3crmz1h2bqzw4d6nhhozwn8b",
+        "date": "2026-12-12",
+        "source": "AIHOT",
+        "desc": "据《华尔街日报》数据，OpenAI 11 月几乎全部季度目标未达成，企业业务缺口达 42%，总营收环比仅增长 3%。",
+        "tag": "AI",
+        "relevance": "行业：AI/数据方向"
+      }
+    ]
+  },
+  "errors": []
+}
