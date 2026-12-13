@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T21:00:02.878205+08:00",
+  "sections": {
+    "politics": [
+      {
+        "title": "中共中央、国务院在南京举行2026年南京大屠杀死难者国家公祭仪式 刘国中出席并讲话",
+        "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088626.htm",
+        "date": "2026-12-13",
+        "source": "中国政府网",
+        "desc": "中共中央、国务院13日上午在南京隆重举行2026年南京大屠杀死难者国家公祭仪式。中共中央政治局委员、国务院副总理刘国中出席并讲话。",
+        "tag": "国内要闻",
+        "relevance": null
+      },
+      {
+        "title": "特朗普再谈梁杰财案：必须尽快修改有关美国未成年人犯罪的法律",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747698.shtml",
+        "date": "2026-12-13",
+        "source": "中新网",
+        "desc": "中新网12月13日电 综合报道，美国总统特朗普当地时间12日在社交媒体上发文，再次就中国公民梁杰财遇袭身亡案表态。",
+        "tag": "国际",
+        "relevance": null
+      }
+    ],
+    "economy": [
+      {
+        "title": "每周债市看点|年内熊猫债发行规模创新高，美联储宣布加息25个基点",
+        "url": "https://www.jiemian.com/article/15441636.html",
+        "date": "2026-12-13",
+        "source": "界面新闻",
+        "desc": "债券交易再划红线。",
+        "tag": "经济",
+        "relevance": null
+      },
+      {
+        "title": "新增“有效”，明年财政政策取向释放新信号",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747986.shtml",
+        "date": "2026-12-13",
+        "source": "中新网",
+        "desc": "聚焦中央经济工作会议｜新增“有效”，明年财政政策取向释放新信号",
+        "tag": "经济",
+        "relevance": null
+      }
+    ],
+    "ai": [
+      {
+        "title": "Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格",
+        "url": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s",
+        "date": "2026-12-13",
+        "source": "AIHOT",
+        "desc": "Anthropic 开发者关系的 Ado Kukic 演示 Claude Code 的 Learn by Doing 输出风格：Claude 给出含 Context、Your Task 和 Guidance 的提示后暂停，等你写完代码并确认，它会先点评一条见解再继续。开启方式为在 v2.1.269…",
+        "tag": "AI",
+        "relevance": null
+      },
+      {
+        "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+        "url": "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh",
+        "date": "2026-12-13",
+        "source": "AIHOT",
+        "desc": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。",
+        "tag": "AI",
+        "relevance": "行业：AI/数据方向"
+      }
+    ]
+  },
+  "errors": []
+}
