@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T21:00:02.958870+08:00",
+  "sections": {
+    "politics": [
+      {
+        "title": "【视频】中共中央、国务院在南京举行2026年南京大屠杀死难者国家公祭仪式",
+        "url": "https://tv.cctv.com/2026/12/13/VIDEs2KzOUWd3r0w6hfHGWcg261213.shtml",
+        "date": "2026-12-13",
+        "source": "中国政府网",
+        "desc": "中共中央、国务院在南京举行2026年南京大屠杀死难者国家公祭仪式。",
+        "tag": "国内要闻",
+        "relevance": null
+      },
+      {
+        "title": "视频｜美国经济学家：中国取得的成就前所未有",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748481.shtml",
+        "date": "2026-12-14",
+        "source": "中新网",
+        "desc": "近日，美国经济学家、马萨诸塞大学阿默斯特分校荣休教授理查德·沃尔夫在接受美国知名社交媒体博主、地缘政治分析师赛勒斯·詹森采访时表示，中国取得的成就前所未有。对于全球南方国家而言，中国的发展道路具有借鉴意义。",
+        "tag": "国际",
+        "relevance": null
+      }
+    ],
+    "economy": [
+      {
+        "title": "金融监管总局：加大对科技创新、“六张网”建设、民营和中小微企业、服务消费等领域的支持力度，稳妥实施房地产发展新模式相关融资制度",
+        "url": "https://www.jiemian.com/article/15446098.html",
+        "date": "2026-12-14",
+        "source": "界面新闻",
+        "desc": "12月14日，金融监管总局党委召开会议，传达学习中央经济工作会议精神，落实国务院常务会议和全国金融系统工作会议要求，研究部署贯彻落实措施。会议要求，更好发挥金融对经济发展的支撑作用。引导金融机构做好“五篇大文章”，加大对科技创新、“六张网”建设、民营和中小微企业、服务消费等领域的支持力度。持续完善适…",
+        "tag": "经济",
+        "relevance": null
+      },
+      {
+        "title": "央行出手！5000亿元买断式逆回购操作来了",
+        "url": "https://www.jiemian.com/article/15446125.html",
+        "date": "2026-12-14",
+        "source": "界面新闻",
+        "desc": "分析师表示，接下来包括买断式逆回购、MLF在内的中期流动性工具有望总体加量续作。",
+        "tag": "经济",
+        "relevance": null
+      }
+    ],
+    "ai": [
+      {
+        "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
+        "url": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj",
+        "date": "2026-12-14",
+        "source": "AIHOT",
+        "desc": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。官方预置的 p…",
+        "tag": "AI",
+        "relevance": null
+      },
+      {
+        "title": "破产公司员工数据成 AI 训练资产，CAIDP 敦促 FTC 介入调查",
+        "url": "https://aihot.news/items/axtwk4i55x4q5jsfvja94p2bp",
+        "date": "2026-12-14",
+        "source": "AIHOT",
+        "desc": "Spirit Airlines 破产时，Google 以 1000 万美元购入其 8 万个邮箱账号、1 亿封邮件和 5 亿条 Teams 消息等企业数据用于训练 AI 模型，法院在引入 Tonic.ai 做去标识化处理后于 11 月批准交易。",
+        "tag": "AI",
+        "relevance": "行业：AI/数据方向"
+      }
+    ]
+  },
+  "errors": []
+}
