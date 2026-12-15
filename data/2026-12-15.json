@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T22:36:47.562953+08:00",
+  "sections": {
+    "politics": [
+      {
+        "title": "李强签署国务院令 公布《生产安全事故隐患排查治理条例》",
+        "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088997.htm",
+        "date": "2026-12-15",
+        "source": "中国政府网",
+        "desc": "国务院总理李强日前签署国务院令，公布《生产安全事故隐患排查治理条例》（以下简称《条例》），自2027年1月1日起施行。",
+        "tag": "国内要闻",
+        "relevance": null
+      },
+      {
+        "title": "跨越84年的共鸣 美国前飞行员追寻中美友谊的历史足迹",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749062.shtml",
+        "date": "2026-12-15",
+        "source": "中新网",
+        "desc": "坐在84年前美国飞行员查尔斯·奥祖克曾坐过的竹椅上，感受他当年所看到的景象、闻到的气息，前美国空军飞行员马修·科尔曼对一段熟读多年的历史有了更身临其境的感受。",
+        "tag": "国际",
+        "relevance": null
+      }
+    ],
+    "economy": [
+      {
+        "title": "美国11月PPI环比下降0.1%，同比上涨5.7%",
+        "url": "https://www.jiemian.com/article/15451140.html",
+        "date": "2026-12-15",
+        "source": "界面新闻",
+        "desc": "",
+        "tag": "经济",
+        "relevance": null
+      },
+      {
+        "title": "ADP：美国私营部门就业人数四周平均每周增加1250人",
+        "url": "https://www.jiemian.com/article/15451120.html",
+        "date": "2026-12-15",
+        "source": "界面新闻",
+        "desc": "",
+        "tag": "经济",
+        "relevance": "就业：应届生政策"
+      }
+    ],
+    "ai": [
+      {
+        "title": "Anthropic 经济指数 2026 年 12 月数据发布：Claude 使用向更广任务扩散",
+        "url": "https://aihot.news/items/ltgqsp0wdbym7xv16crdk44ml",
+        "date": "2026-12-15",
+        "source": "AIHOT",
+        "desc": "Anthropic 发布 Anthropic Economic Index 2026 年 12 月数据，覆盖至 2026 年 10 月，并宣布此后每月发布约 45 天前的月度数据，数据集可在 Hugging Face 下载。",
+        "tag": "AI",
+        "relevance": null
+      },
+      {
+        "title": "Anthropic 发布智能体团队规模化研究报告",
+        "url": "https://aihot.news/items/bv46ydj3kaw23qpp6k5zebenc",
+        "date": "2026-12-15",
+        "source": "AIHOT",
+        "desc": "Anthropic 发布关于规模化智能体团队的研究长文，称截至 2026 年 10 月内部平台约有 43,000 个智能体同时运行，远超约 5,300 名员工，约四分之三的智能体以 10 个以上的团队协作。",
+        "tag": "AI",
+        "relevance": null
+      }
+    ]
+  },
+  "errors": []
+}
