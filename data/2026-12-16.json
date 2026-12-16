@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T21:00:03.960008+08:00",
+  "sections": {
+    "politics": [
+      {
+        "title": "【视频】李强签署国务院令 公布《生产安全事故隐患排查治理条例》",
+        "url": "https://tv.cctv.com/2026/12/15/VIDEPLO7xOUyIwhnOFTqQjls261215.shtml",
+        "date": "2026-12-15",
+        "source": "中国政府网",
+        "desc": "央视网消息（新闻联播）：国务院总理李强日前签署国务院令，公布《生产安全事故隐患排查治理条例》（以下简称《条例》），自2027年1月1日起施行。《条例》旨在深入排查治理生产安全事故隐患，提升排查治理质量和效果，推动安全生产治理模式向事前预防转型，防止和减少生产安全事故，保障人民群众生命和财产安全。主要…",
+        "tag": "国内要闻",
+        "relevance": null
+      },
+      {
+        "title": "全面零关税带来新机遇 中国经验助力非洲现代化",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749817.shtml",
+        "date": "2026-12-16",
+        "source": "中新网",
+        "desc": "全球洞察｜全面零关税带来新机遇 中国经验助力非洲现代化",
+        "tag": "国际",
+        "relevance": null
+      }
+    ],
+    "economy": [
+      {
+        "title": "服务消费热起来 就业空间大起来",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749936.shtml",
+        "date": "2026-12-16",
+        "source": "中新网",
+        "desc": "“经”彩新图景丨服务消费热起来 就业空间大起来",
+        "tag": "经济",
+        "relevance": "就业：应届生政策"
+      },
+      {
+        "title": "湖南东安武术搭台拓文旅 文体融合激活县域消费",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749979.shtml",
+        "date": "2026-12-16",
+        "source": "中新网",
+        "desc": "中新网永州12月16日电(唐小晴 唐涛华)在近日举行的湖南永州市东安县第九届武术文化旅游周上，刀枪剑棍轮番展演，各类拳法套路连贯舒展。本届活动同步发布武侠主题精品旅游线路，并举办永州市青少年武术锦标赛。",
+        "tag": "经济",
+        "relevance": null
+      }
+    ],
+    "ai": [
+      {
+        "title": "Google Labs 的 Josh Woodward：新 Gemini 智能体修复两个 bug 后开始全速放量",
+        "url": "https://aihot.news/items/e05s6quu3bbp42v0fvosnflpv",
+        "date": "2026-12-16",
+        "source": "AIHOT",
+        "desc": "Josh Woodward 表示连夜修复两个 bug，新 Gemini 智能体此前控制在不到 50% 的灰度发布，现已开始全速放量，并感谢用户耐心等待。其引用的发布说明称该智能体免费、正陆续在美国、加拿大、澳大利亚和韩国推出，定位为连续的助手式线程，原有聊天仍适合写作、编码和深度工作。",
+        "tag": "AI",
+        "relevance": null
+      },
+      {
+        "title": "实测OpenAI Skydive：语音操控Mac桌面剪辑改PPT，附额度账与省积分用法",
+        "url": "https://aihot.news/items/p5pt633ifle576smo30507j8c",
+        "date": "2026-12-16",
+        "source": "AIHOT",
+        "desc": "作者实测OpenAI新上线的Skydive，仅靠语音就完成了刷X记选题、剪映粗剪导出两分钟视频和反复改PPT等桌面操作，全程未碰键鼠。Skydive底层为GPT-6.1 Terra，默认速度比旧版快17倍，500美元档最快模式快26倍；它按秒扣额度并与Codex共享每周总额度，100美元一周约够用5…",
+        "tag": "AI",
+        "relevance": "行业：AI/数据方向"
+      }
+    ]
+  },
+  "errors": []
+}
