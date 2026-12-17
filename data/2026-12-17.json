@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T21:00:03.738722+08:00",
+  "sections": {
+    "politics": [
+      {
+        "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
+        "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+        "date": "2026-12-15",
+        "source": "中国政府网",
+        "desc": "三、通过《太湖流域防洪规划》实施，到2035年，太湖流域建成与长江经济带发展、长三角一体化发展等区域重大战略相适应的现代化流域防洪减灾体系，流域洪涝水外排能力明显提升，流域骨干河湖堤防全部达标，上海、杭州、苏州、无锡、嘉兴等重要城市防洪能力显著提升，流域防洪骨干工程与圩区防洪除涝工程调度协同高效，流域防洪标准达到100年一遇，能够总体安全防御与1999年实况相当的洪水。",
+        "tag": "国内政策",
+        "relevance": null
+      },
+      {
+        "title": "古特雷斯赞赏中国支持联合国和助力全球能源转型",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750353.shtml",
+        "date": "2026-12-17",
+        "source": "中新网",
+        "desc": "新华社联合国12月16日电(记者尚绪谦)联合国秘书长古特雷斯16日在任期结束前的记者会上称赞中国对联合国的支持以及对全球能源转型的贡献。",
+        "tag": "国际",
+        "relevance": null
+      }
+    ],
+    "economy": [
+      {
+        "title": "日本央行召开货币政策会议，预计将加息至1.5%",
+        "url": "https://www.jiemian.com/article/15460047.html",
+        "date": "2026-12-17",
+        "source": "界面新闻",
+        "desc": "",
+        "tag": "经济",
+        "relevance": null
+      },
+      {
+        "title": "英国央行行长：未出现能缓解通胀上行风险的消息前，仍认为有必要进一步上调银行利率",
+        "url": "https://www.jiemian.com/article/15460026.html",
+        "date": "2026-12-17",
+        "source": "界面新闻",
+        "desc": "英国央行行长贝利12月17日称，在未出现能缓解通胀上行风险的消息前，仍认为有必要进一步上调银行利率。（新华财经）",
+        "tag": "经济",
+        "relevance": null
+      }
+    ],
+    "ai": [
+      {
+        "title": "前 OpenAI 与 Anthropic 研究员宣誓指称两家公司为竞争放宽安全标准",
+        "url": "https://aihot.news/items/q6iqw9d95sqj5aocvmzip0qcp",
+        "date": "2026-12-17",
+        "source": "AIHOT",
+        "desc": "四位州总检察长诉讼新公开的前研究员宣誓证词称，Anthropic 在 Claude Opus 4 发布前八天放宽安全要求，把国家级攻击者移出模型权重防护威胁清单；OpenAI 则由发布团队自批安全案例，并要求安全研究员为 GPT-5.6 Sol 的失准证据和 GPT-6 Astra 的低链式推理可监…",
+        "tag": "AI",
+        "relevance": "行业：AI/数据方向"
+      },
+      {
+        "title": "Anthropic 数学家 Alpöge 借助 Claude 完成的 41 项猜想证明通过 Lean 独立验证，但因代码混淆遭数学界谴责",
+        "url": "https://aihot.news/items/xqoqgfsws929v0tsa08ptujm6",
+        "date": "2026-12-17",
+        "source": "AIHOT",
+        "desc": "MIT 数学家 Andrew Sutherland 独立验证了 Anthropic 数学家 Levent Alpöge 及匿名同事借助 Claude 完成的 41 项数学命题证明，涉及 abc 猜想、扩展黎曼猜想、Vojta 猜想等，15 个 Lean 工程共 14577554 行代码，全部通过 L…",
+        "tag": "AI",
+        "relevance": null
+      }
+    ]
+  },
+  "errors": []
+}
