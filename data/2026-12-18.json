@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T21:00:04.008349+08:00",
+  "sections": {
+    "politics": [
+      {
+        "title": "李强主持召开国务院常务会议 听取公立医院改革工作进展情况汇报等",
+        "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089331.htm",
+        "date": "2026-12-18",
+        "source": "中国政府网",
+        "desc": "国务院总理李强12月18日主持召开国务院常务会议，听取公立医院改革工作进展情况汇报，研究预算管理制度改革有关工作，部署防灾减灾救灾和安全生产工作。",
+        "tag": "国内要闻",
+        "relevance": null
+      },
+      {
+        "title": "美国常驻联合国副代表遭特朗普解雇",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751042.shtml",
+        "date": "2026-12-18",
+        "source": "中新网",
+        "desc": "中新网12月18日电 综合美媒报道，当地时间12月17日，美国媒体援引政府官员消息报道称，美国总统特朗普已于16日晚解雇美国常驻联合国副代表塔米·布鲁斯。",
+        "tag": "国际",
+        "relevance": null
+      }
+    ],
+    "economy": [
+      {
+        "title": "封关一年，海南国际旅游消费中心建设加速推进",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751310.shtml",
+        "date": "2026-12-18",
+        "source": "中新网",
+        "desc": "12月18日，海南自贸港全岛封关运作满一年。",
+        "tag": "经济",
+        "relevance": null
+      },
+      {
+        "title": "青海省算力规模超10万P 绿电使用占比超90%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751292.shtml",
+        "date": "2026-12-18",
+        "source": "中新网",
+        "desc": "中新社西宁12月18日电 (祁增蓓)青海省优化营商环境专题新闻发布会18日在西宁召开。会上透露，该省通过国家评审的算力规模超10万P(即PFLOPS，每秒执行1千万亿次浮点运算)，年底预计点亮4万P，算力中心绿电使用占比超90%。",
+        "tag": "经济",
+        "relevance": "行业：AI/数据方向"
+      }
+    ],
+    "ai": [
+      {
+        "title": "Google DeepMind 用 AlphaProof Code 对 Signal 加密代码完成机器码级形式化验证",
+        "url": "https://aihot.news/items/yk9ob5p720fc50xh3rk4yl4sp",
+        "date": "2026-12-18",
+        "source": "AIHOT",
+        "desc": "Google DeepMind 发布论文，用 AlphaProof Code 数学证明 Signal 的加密有效，即只有发送方和接收方能读取消息，即使攻击者控制网络和 Signal 服务器。",
+        "tag": "AI",
+        "relevance": null
+      },
+      {
+        "title": "美国参议院要求 Nvidia 董事会明年 1 月就芯片走私指控公开作证",
+        "url": "https://aihot.news/items/xwq8fr25f0xg85saouk7kjzzx",
+        "date": "2026-12-18",
+        "source": "AIHOT",
+        "desc": "参议院银行委员会两党领导人致信要求 Nvidia 董事长 Harvey Jones 及国家安全委员会成员明年 1 月出席公开听证，就其先进 AI 芯片被走私流入中国的指控作证，若拒绝将发传票强制到庭。",
+        "tag": "AI",
+        "relevance": null
+      }
+    ]
+  },
+  "errors": []
+}
