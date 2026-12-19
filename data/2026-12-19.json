@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T21:00:03.600706+08:00",
+  "sections": {
+    "politics": [
+      {
+        "title": "【视频】国务院举行宪法宣誓仪式 李强总理监誓",
+        "url": "https://tv.cctv.com/2026/12/18/VIDEgx49NFb88aHinEMefvRB261218.shtml",
+        "date": "2026-12-18",
+        "source": "中国政府网",
+        "desc": "央视网消息（新闻联播）：12月18日，国务院举行宪法宣誓仪式。国务院总理李强监誓。",
+        "tag": "国内要闻",
+        "relevance": null
+      },
+      {
+        "title": "韩国强烈抗议日本新版安保文件有关独岛主张",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751441.shtml",
+        "date": "2026-12-19",
+        "source": "中新网",
+        "desc": "中新社首尔12月19日电 (记者 金旭)韩国外交部当地时间18日强烈抗议日本通过新版“安保三文件”有关独岛(日本称“竹岛”)主权的不当主张，强调日本的防卫与安保政策应坚持和平宪法精神，朝着有助于维护地区和平与稳定的方向推进。",
+        "tag": "国际",
+        "relevance": null
+      }
+    ],
+    "economy": [
+      {
+        "title": "商务部：对原产于美国、韩国和欧盟的进口三元乙丙橡胶继续征收反倾销税",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751599.shtml",
+        "date": "2026-12-19",
+        "source": "中新网",
+        "desc": "中新网12月19日电 据商务部网站消息，商务部发布2026年第69号公告，公布对原产于美国、韩国和欧盟的进口三元乙丙橡胶所适用反倾销措施的期终复审裁定。",
+        "tag": "经济",
+        "relevance": null
+      },
+      {
+        "title": "人工智能产业科协在杭州成立",
+        "url": "https://www.jiemian.com/article/15466726.html",
+        "date": "2026-12-19",
+        "source": "界面新闻",
+        "desc": "",
+        "tag": "经济",
+        "relevance": "行业：AI/数据方向"
+      }
+    ],
+    "ai": [
+      {
+        "title": "Anthropic 员工分享 Claude Code 本地规划加云端执行的混合工作流",
+        "url": "https://aihot.news/items/fxululp3x8nbo6qnboxm6ycn4",
+        "date": "2026-12-19",
+        "source": "AIHOT",
+        "desc": "作者分享自己的 Claude Code 使用循环：本地做规划，提交并推送计划，用 --cloud 发送到云端执行，再用 claude --teleport 拉回本地手动收尾。他说明云端会话可以拉下来，但正在运行的本地会话不能推上去；该能力面向 Pro、Max、Ultra、Team 和 Enterpr…",
+        "tag": "AI",
+        "relevance": null
+      },
+      {
+        "title": "Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型",
+        "url": "https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp",
+        "date": "2026-12-19",
+        "source": "AIHOT",
+        "desc": "Google DeepMind 宣布新模型上线，配备 minimal thinking level 以更快处理简单请求，代码编辑更干净、分析更锐利。该模型在 Gemini App 中更擅长多步任务，现已成为 Gemini agent 的默认模型，并正在 Gemini API、Google AI St…",
+        "tag": "AI",
+        "relevance": null
+      }
+    ]
+  },
+  "errors": [
+    "国家统计局：The read operation timed out"
+  ]
+}
