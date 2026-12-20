@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T21:00:03.473065+08:00",
+  "sections": {
+    "politics": [
+      {
+        "title": "【视频】李强主持召开国务院常务会议",
+        "url": "https://tv.cctv.com/2026/12/19/VIDEKaMcewVmMV2LTS14nvBk261219.shtml",
+        "date": "2026-12-19",
+        "source": "中国政府网",
+        "desc": "央视网消息（新闻联播）：国务院总理李强12月18日主持召开国务院常务会议，听取公立医院改革工作进展情况汇报，研究预算管理制度改革有关工作，部署防灾减灾救灾和安全生产工作。",
+        "tag": "国内要闻",
+        "relevance": null
+      },
+      {
+        "title": "伊朗德黑兰省发生两辆汽车爆炸事件",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752080.shtml",
+        "date": "2026-12-20",
+        "source": "中新网",
+        "desc": "中新网12月20日电 据伊朗媒体当地时间20日报道，伊朗德黑兰省马拉德地区发生两辆汽车爆炸事件，爆炸造成人员伤亡。",
+        "tag": "国际",
+        "relevance": null
+      }
+    ],
+    "economy": [
+      {
+        "title": "中信证券：2027年港股有望较A股更受益于国内消费复苏",
+        "url": "https://www.jiemian.com/article/15467655.html",
+        "date": "2026-12-20",
+        "source": "界面新闻",
+        "desc": "",
+        "tag": "经济",
+        "relevance": null
+      },
+      {
+        "title": "韩文秀：我国GDP规模和人均水平将迈上新台阶 实现新突破",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752052.shtml",
+        "date": "2026-12-20",
+        "source": "中新网",
+        "desc": "由中国社会科学院主办、中国国际经济交流中心承办的第18届中国经济年会(2026-2027)今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，“十五五”开局之年，我国发展面临的外部冲击挑战接踵而至，国内改革发展稳定任务艰巨而繁重，我国经济稳健前行，动能向新、结构向优态势更趋…",
+        "tag": "经济",
+        "relevance": null
+      }
+    ],
+    "ai": [
+      {
+        "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对",
+        "url": "https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv",
+        "date": "2026-12-20",
+        "source": "AIHOT",
+        "desc": "Anthropic 联合创始人 Sam McCandlish 宣布，下一代 Opus 模型（Claude Opus 5.5 的继任者）将禁止外部用户利用 Claude 开展 AI 模型预训练相关研究，涉及训练数据、模型架构、优化器和规模扩展等方面，触发限制的请求会自动切换至旧版模型处理，而 Anth…",
+        "tag": "AI",
+        "relevance": "行业：AI/数据方向"
+      },
+      {
+        "title": "OpenAI 称内部 AI 模型提出 Birch and Swinnerton-Dyer 猜想证明",
+        "url": "https://aihot.news/items/boi4fn05liwezqfdwpa68reup",
+        "date": "2026-12-20",
+        "source": "AIHOT",
+        "desc": "OpenAI 宣称其内部 AI 模型对悬置 60 余年、悬赏 100 万美元的千禧年大奖难题 Birch and Swinnerton-Dyer 猜想的弱形式提出解法，并在 GitHub 发布 Lean 形式化和自然语言两个版本的证明，均未经同行评审。",
+        "tag": "AI",
+        "relevance": "行业：AI/数据方向"
+      }
+    ]
+  },
+  "errors": []
+}
