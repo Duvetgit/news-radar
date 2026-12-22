@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T21:00:03.389537+08:00",
+  "sections": {
+    "politics": [
+      {
+        "title": "中共中央政治局常务委员会召开会议 研究部署甘肃会宁抗震救灾工作 中共中央总书记习近平主持会议",
+        "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089495.htm",
+        "date": "2026-12-22",
+        "source": "中国政府网",
+        "desc": "中共中央政治局常务委员会12月22日召开会议，研究部署甘肃会宁抗震救灾工作。中共中央总书记习近平主持会议并发表重要讲话。",
+        "tag": "国内要闻",
+        "relevance": null
+      },
+      {
+        "title": "以色列新总理将与特朗普会晤 伊朗和加沙或为关键议题",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752696.shtml",
+        "date": "2026-12-22",
+        "source": "中新网",
+        "desc": "中新网12月22日电 据美联社及美国有线电视新闻网(CNN)报道，以色列新任总理艾森科特将于当地时间22日与美国总统特朗普在美佛罗里达州海湖庄园举行首次面对面会晤。伊朗战事和加沙问题预计将成为双方讨论的关键议题。",
+        "tag": "国际",
+        "relevance": null
+      }
+    ],
+    "economy": [
+      {
+        "title": "今年前11月新疆进出口总值超5000亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753109.shtml",
+        "date": "2026-12-22",
+        "source": "中新网",
+        "desc": "中新社乌鲁木齐12月22日电 (胡嘉琛)记者22日从乌鲁木齐海关获悉，今年前11个月，新疆进出口总值5097.6亿元(人民币，下同)，同比(下同)增长10.9%，较去年提前一个月突破5000亿元。其中，出口4433.6亿元，增长9.3%；进口664亿元，增长23.3%。",
+        "tag": "经济",
+        "relevance": null
+      },
+      {
+        "title": "中国信通院：我国智能算力规模已达2592 EFLOPS，同比增长146%",
+        "url": "https://www.jiemian.com/article/15477255.html",
+        "date": "2026-12-22",
+        "source": "界面新闻",
+        "desc": "",
+        "tag": "经济",
+        "relevance": "行业：AI/数据方向"
+      }
+    ],
+    "ai": [
+      {
+        "title": "Simon Willison 实测 Claude Sonnet 5.6 与 Opus 5.6，Anthropic 同步收紧模型使用限制",
+        "url": "https://aihot.news/items/wjmduceyj5eg2lp8qgginlh68",
+        "date": "2026-12-22",
+        "source": "AIHOT",
+        "desc": "Simon Willison 实测 Anthropic 发布的 Claude Sonnet 5.6 与 Claude Opus 5.6，价格与前任持平，订阅用户假期获 2x 用量上限和一次免费重置。",
+        "tag": "AI",
+        "relevance": null
+      },
+      {
+        "title": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，智能成本大幅下降并伴随 #DeClaude 抵制",
+        "url": "https://aihot.news/items/to5qjj9su2v5fv30r0ziermdw",
+        "date": "2026-12-22",
+        "source": "AIHOT",
+        "desc": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格保持不变（Opus $4/$20、Sonnet $2/$10 每百万输入/输出 token），上下文窗口 1M token。",
+        "tag": "AI",
+        "relevance": null
+      }
+    ]
+  },
+  "errors": []
+}
