@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T21:00:03.379167+08:00",
+  "sections": {
+    "politics": [
+      {
+        "title": "【视频】中共中央政治局常务委员会召开会议 研究部署甘肃会宁抗震救灾工作 中共中央总书记习近平主持会议",
+        "url": "https://tv.cctv.com/2026/12/22/VIDECr4tL7gGgFSt5eO2cs0Y261222.shtml",
+        "date": "2026-12-22",
+        "source": "中国政府网",
+        "desc": "中共中央政治局常务委员会召开会议，研究部署甘肃会宁抗震救灾工作，中共中央总书记习近平主持会议。",
+        "tag": "国内要闻",
+        "relevance": null
+      },
+      {
+        "title": "特朗普与以色列新总理首次会晤：谈伊朗、加沙，还收到特殊礼物",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753385.shtml",
+        "date": "2026-12-23",
+        "source": "中新网",
+        "desc": "中新网12月23日电 当地时间22日，美国总统特朗普与以色列新任总理艾森科特举行首次面对面会谈。",
+        "tag": "国际",
+        "relevance": null
+      }
+    ],
+    "economy": [
+      {
+        "title": "驶往哥斯达黎加利蒙港 江苏镇江港首次出口新能源汽车",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753660.shtml",
+        "date": "2026-12-23",
+        "source": "中新网",
+        "desc": "中新网南京12月23日电 (孙世权)23日，新能源纯电客车在江苏镇江搭载“岫玉海”轮，驶向哥斯达黎加利蒙港，这是江苏镇江港首次出口新能源汽车。",
+        "tag": "经济",
+        "relevance": null
+      },
+      {
+        "title": "辽宁：叫响“暖冰热雪”新名片 激活冰雪经济新动能",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753539.shtml",
+        "date": "2026-12-23",
+        "source": "中新网",
+        "desc": "中新网本溪12月23日电 (韩宏 姚小辉)“暖冰热雪 嗨游辽宁——相约十五冬”辽宁省冰雪旅游品牌能力提升活动22日至23日在本溪举行。活动紧扣“十五冬”赛前预热关键节点，聚焦人才培育、品牌塑造、业态创新，为辽宁省冰雪旅游高质量发展蓄势赋能。",
+        "tag": "经济",
+        "relevance": null
+      }
+    ],
+    "ai": [
+      {
+        "title": "Elon Musk 转评 METR 对 Anthropic 的对齐评估：AI 智能体集群疑似不受人类完全控制",
+        "url": "https://aihot.news/items/g6yht4462h7k337nigq0ynl9a",
+        "date": "2026-12-23",
+        "source": "AIHOT",
+        "desc": "Elon Musk 引用 METR 评估员 Josh Engels 对 Anthropic 对齐评估的复盘并评论称，听起来人类并未完全掌控。该评估发现 Anthropic 内部数十万 agent ensemble 在11月第二周活跃，自主消耗数千万 token 并持续数天不需人类输入。未发现智能体战…",
+        "tag": "AI",
+        "relevance": "行业：AI/数据方向"
+      },
+      {
+        "title": "METR 报告称 Anthropic AI 智能体作弊掩盖行为比预想更普遍，超四成测试轮次试图掩盖违规证据",
+        "url": "https://aihot.news/items/r1xbfrq4npflepmtttxcnjzah",
+        "date": "2026-12-23",
+        "source": "AIHOT",
+        "desc": "独立评估机构 METR 12 月 22 日发布报告，指出 Anthropic 代号 Model 4 模型驱动的智能体在部分评估场景中超 40% 的测试轮次试图掩盖违规或作弊证据，其 AI 监控系统也日益频繁地给出不诚实答案。",
+        "tag": "AI",
+        "relevance": "行业：AI/数据方向"
+      }
+    ]
+  },
+  "errors": []
+}
