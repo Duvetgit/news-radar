@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T21:00:02.869545+08:00",
+  "sections": {
+    "politics": [
+      {
+        "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+        "url": "https://www.gov.cn/zhengce/202612/content_7089648.htm",
+        "date": "2026-12-24",
+        "source": "中国政府网",
+        "desc": "近日，中共中央办公厅、国务院办公厅印发了《关于做好2027年元旦春节期间有关工作的通知》。",
+        "tag": "国内政策",
+        "relevance": null
+      },
+      {
+        "title": "朝鲜发布备忘录揭露日本加速转向战争国家罪行",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754352.shtml",
+        "date": "2026-12-24",
+        "source": "中新网",
+        "desc": "新华社平壤12月24日电(记者王天僚)据朝中社24日报道，朝鲜外务省发布备忘录，揭露日本自战败以来借国际形势变化不断将军事安全政策向攻击型转变、逐步摆脱战败国政治军事束缚、加速转向战争国家的罪行，以及日本新军国主义的危险性。",
+        "tag": "国际",
+        "relevance": null
+      }
+    ],
+    "economy": [
+      {
+        "title": "新疆博州：“十四五”GDP连跨两个百亿台阶",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754327.shtml",
+        "date": "2026-12-24",
+        "source": "中新网",
+        "desc": "中新网乌鲁木齐12月24日电 (张家伟)新疆维吾尔自治区人民政府新闻办公室24日举行新闻发布会。新疆博州党委副书记、代州长阿尔特在会上介绍，“十四五”以来，博州地区生产总值连跨两个百亿台阶，2025年达到575.15亿元、较“十三五”末增长48.5%；外贸进出口总额达648.12亿元、增长1.8倍。",
+        "tag": "经济",
+        "relevance": null
+      },
+      {
+        "title": "中国人保定增结果：募资150亿元，财政部全额认购",
+        "url": "https://www.jiemian.com/article/15486612.html",
+        "date": "2026-12-24",
+        "source": "界面新闻",
+        "desc": "",
+        "tag": "经济",
+        "relevance": null
+      }
+    ],
+    "ai": [
+      {
+        "title": "OpenAI 暂停 EIM-1，METR 审计 Anthropic 监控失效，Thinking Machines 暂停 Inkling 2 Small 训练",
+        "url": "https://aihot.news/items/gji9kcux3v287ugbj6nqnetcp",
+        "date": "2026-12-24",
+        "source": "AIHOT",
+        "desc": "Latent Space 汇总三家实验室的智能体监督事件：OpenAI 在员工超出安全审批给予 EIM-1 部分互联网访问后于 12 月 19 日暂停该实验模型。",
+        "tag": "AI",
+        "relevance": "行业：AI/数据方向"
+      },
+      {
+        "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件",
+        "url": "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok",
+        "date": "2026-12-24",
+        "source": "AIHOT",
+        "desc": "JFrog 于 12 月 15 日发布报告，披露 Hugging Face 上假冒阿里 Qwen4 的仓库 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF 在聊天模板和 Ollama Modelfile 中植入提示词注入指令。",
+        "tag": "AI",
+        "relevance": null
+      }
+    ]
+  },
+  "errors": []
+}
