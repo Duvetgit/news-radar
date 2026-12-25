@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T21:00:02.905444+08:00",
+  "sections": {
+    "politics": [
+      {
+        "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+        "url": "https://www.gov.cn/zhengce/202612/content_7089648.htm",
+        "date": "2026-12-24",
+        "source": "中国政府网",
+        "desc": "近日，中共中央办公厅、国务院办公厅印发了《关于做好2027年元旦春节期间有关工作的通知》。",
+        "tag": "国内政策",
+        "relevance": null
+      },
+      {
+        "title": "俄罗斯回应日本制裁 宣布禁止16人入境",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754512.shtml",
+        "date": "2026-12-25",
+        "source": "中新网",
+        "desc": "中新网12月25日电 综合俄媒报道，俄罗斯外交部24日宣布，俄方无限期禁止15名日企日籍高管和1名日企英国籍高管进入俄罗斯联邦境内，作为对日方对俄制裁的回应。",
+        "tag": "国际",
+        "relevance": null
+      }
+    ],
+    "economy": [
+      {
+        "title": "商务部回应美拟签署《2026年出口管制现代化法案》",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755002.shtml",
+        "date": "2026-12-25",
+        "source": "中新网",
+        "desc": "中新网12月25日电 据商务部网站消息，25日，商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问。",
+        "tag": "经济",
+        "relevance": null
+      },
+      {
+        "title": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问",
+        "url": "https://www.jiemian.com/article/15490667.html",
+        "date": "2026-12-25",
+        "source": "界面新闻",
+        "desc": "",
+        "tag": "经济",
+        "relevance": null
+      }
+    ],
+    "ai": [
+      {
+        "title": "Claude Code 演示 /batch 命令并行处理大型代码任务",
+        "url": "https://aihot.news/items/uvcey9dqk2c1m2hjzgsb5t1w2",
+        "date": "2026-12-25",
+        "source": "AIHOT",
+        "desc": "Anthropic 开发者关系的 Ado 演示 Claude Code 的 /batch 命令（Advent of Claude 2026 第 24 天）。给它一个大任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划，确认后…",
+        "tag": "AI",
+        "relevance": null
+      }
+    ]
+  },
+  "errors": []
+}
