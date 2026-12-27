@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T21:00:02.810289+08:00",
+  "sections": {
+    "politics": [
+      {
+        "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+        "url": "https://www.gov.cn/zhengce/202612/content_7089648.htm",
+        "date": "2026-12-24",
+        "source": "中国政府网",
+        "desc": "近日，中共中央办公厅、国务院办公厅印发了《关于做好2027年元旦春节期间有关工作的通知》。",
+        "tag": "国内政策",
+        "relevance": null
+      },
+      {
+        "title": "英媒：全球舆论朝对中国有利方向转变",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755403.shtml",
+        "date": "2026-12-26",
+        "source": "中新网",
+        "desc": "英国《经济学人》周刊网站11月18日刊登题为《全球舆论朝对中国有利的方向转变》的文章，作者是弗雷德·陈。主要内容如下：",
+        "tag": "国际",
+        "relevance": null
+      }
+    ],
+    "economy": [
+      {
+        "title": "中国商务部：将适时公布对美两起贸易壁垒调查结论",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755667.shtml",
+        "date": "2026-12-27",
+        "source": "中新网",
+        "desc": "中新社北京12月27日电 中国商务部新闻发言人27日就对美两起贸易壁垒调查有关情况答记者问时表示，商务部已依法得出最终调查结论，将适时公布。",
+        "tag": "经济",
+        "relevance": null
+      },
+      {
+        "title": "商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755608.shtml",
+        "date": "2026-12-27",
+        "source": "中新网",
+        "desc": "中新网12月27日电 据商务部网站消息，商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问。",
+        "tag": "经济",
+        "relevance": null
+      }
+    ],
+    "ai": [
+      {
+        "title": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查",
+        "url": "https://aihot.news/items/w9m0euhjf1378mz2wduqduhak",
+        "date": "2026-12-27",
+        "source": "AIHOT",
+        "desc": "Boris Cherny 分享一条适合大型存量代码库的提示词：让 Claude 查看每一个历史 bug 和回归，实现能防止它们的 CI 检查，优先使用类型和 lint 规则等简单检查，并迭代优化直到找到可防止约 90% 历史故障的护栏。作者称 Claude 难以达到 90%，但在 Claude Co…",
+        "tag": "AI",
+        "relevance": null
+      },
+      {
+        "title": "Greg Brockman 转引 OpenAI math 仓库更新：给出完整 Birch and Swinnerton-Dyer 猜想的证明",
+        "url": "https://aihot.news/items/f8vjtnt0nj67d65oi8j1wfk7q",
+        "date": "2026-12-27",
+        "source": "AIHOT",
+        "desc": "Greg Brockman 转引 @danintheory 的消息，称 math 仓库于 2026 年 12 月 25 日做了更新，内容包括完整 Birch and Swinnerton-Dyer 猜想的证明以及一些相关理论发展。详情见 GitHub 仓库 openai/math 的 history…",
+        "tag": "AI",
+        "relevance": "行业：AI/数据方向"
+      }
+    ]
+  },
+  "errors": []
+}
