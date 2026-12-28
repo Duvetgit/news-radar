@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T21:00:03.021380+08:00",
+  "sections": {
+    "politics": [
+      {
+        "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+        "url": "https://www.gov.cn/zhengce/202612/content_7089648.htm",
+        "date": "2026-12-24",
+        "source": "中国政府网",
+        "desc": "近日，中共中央办公厅、国务院办公厅印发了《关于做好2027年元旦春节期间有关工作的通知》。",
+        "tag": "国内政策",
+        "relevance": null
+      },
+      {
+        "title": "俄罗斯谴责美国对古巴非法使用武力",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756189.shtml",
+        "date": "2026-12-28",
+        "source": "中新网",
+        "desc": "中新社莫斯科12月28日电 俄罗斯外交部28日发表声明，谴责美国针对古巴所采取的“蓄谋已久且完全无端的非法武力行为”，称此举严重违反国际法基本原则和准则。",
+        "tag": "国际",
+        "relevance": null
+      }
+    ],
+    "economy": [
+      {
+        "title": "一片雪花撬动万亿产业 中国“冰雪经济”正热",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756085.shtml",
+        "date": "2026-12-28",
+        "source": "中新网",
+        "desc": "入冬以来，全国多地持续打造新场景、新业态，带动冰雪旅游持续升温。从“冰天雪地”到“金山银山”，曾经的“冷资源”正被不断盘活，成为激发冬日消费活力的“热引擎”。",
+        "tag": "经济",
+        "relevance": null
+      },
+      {
+        "title": "明年起我国将调整部分商品关税税率税目",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756053.shtml",
+        "date": "2026-12-28",
+        "source": "中新网",
+        "desc": "中新网12月28日电 据财政部网站消息，国务院关税税则委员会发布《2027年关税调整方案》(以下简称《方案》)。《方案》深入贯彻党的二十大和二十届历次全会精神，完整准确全面贯彻新发展理念，加快构建新发展格局，坚持稳中求进工作总基调，统筹国内国际两个大局，统筹发展和安全，通过科学调整进口关税税率、优化…",
+        "tag": "经济",
+        "relevance": null
+      }
+    ],
+    "ai": [
+      {
+        "title": "Anthropic 工程师 Michael Graczyk 称 Claude 应在特定情况下被允许杀人，帖文随后删除",
+        "url": "https://aihot.news/items/k4qazcy7pe3rk4irh25k4cvek",
+        "date": "2026-12-28",
+        "source": "AIHOT",
+        "desc": "Anthropic 强化学习工程师 Michael Graczyk 在 X 上发帖（后删除）称 Claude 应在某些情况下被允许杀人，理由同警察和士兵持枪，并表示控制由更聪明的机器接管后\"精英不必是人类\"。",
+        "tag": "AI",
+        "relevance": null
+      },
+      {
+        "title": "蚂蚁数科发布 0.8B 文档 OCR 模型 DT-OCR-1.0",
+        "url": "https://aihot.news/items/fqcccyqzfrpir93mgfx4m1fqk",
+        "date": "2026-12-28",
+        "source": "AIHOT",
+        "desc": "蚂蚁数科（Ant Digital Technologies）基于 Qwen3.5 微调发布 0.8B 轻量文档 OCR 模型 DT-OCR-1.0，支持印刷文本识别、数学公式转 LaTeX 和复杂表格结构重建。",
+        "tag": "AI",
+        "relevance": null
+      }
+    ]
+  },
+  "errors": []
+}
