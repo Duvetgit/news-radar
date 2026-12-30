@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T21:00:02.791467+08:00",
+  "sections": {
+    "politics": [
+      {
+        "title": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
+        "url": "https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
+        "date": "2026-12-28",
+        "source": "中国政府网",
+        "desc": "到2030年，我国公民具备科学素质比例达到22%，各地区、各人群科学素质发展不均衡状况进一步改善，科学素质建设能力持续提升，科普服务体系不断完善，创新文化氛围更加浓厚，科学素质国际交流合作深化拓展，有力支撑高水平科技自立自强。",
+        "tag": "国内政策",
+        "relevance": null
+      },
+      {
+        "title": "金正恩：朝鲜为应对美国敌视政策所采取的最强硬基调未变",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757173.shtml",
+        "date": "2026-12-30",
+        "source": "中新网",
+        "desc": "中新网12月30日电 据朝中社报道，当地时间12月29日，朝鲜劳动党总书记、国务委员长金正恩表示，坚定捍卫朝鲜主权、安全和发展利益免遭美国敌对威胁侵害是朝鲜目前的主要政策目标，朝鲜为应对美国敌视政策所采取的最强硬对美基调没有改变。",
+        "tag": "国际",
+        "relevance": null
+      }
+    ],
+    "economy": [
+      {
+        "title": "四张名片启新程！兴县力争到2030年GDP突破300亿元",
+        "url": "https://www.jiemian.com/article/15507029.html",
+        "date": "2026-12-30",
+        "source": "界面新闻",
+        "desc": "兴县是全省国土面积最大的县，也是吕梁精神的重要发源地。",
+        "tag": "经济",
+        "relevance": null
+      },
+      {
+        "title": "速腾聚创发布空间相机SC1，已进入硅谷AI企业供应链",
+        "url": "https://www.jiemian.com/article/15507049.html",
+        "date": "2026-12-30",
+        "source": "界面新闻",
+        "desc": "12月30日，速腾聚创正式发布原生RGB-D空间相机SC1，可用于大范围无标记捕捉人体运动、人手操作与物体运动的动态细节。界面新闻获悉，目前，空间相机SC1已进入硅谷多家顶尖AI企业供应链体系，并与北美头部大模型公司及全球领先的人形机器人企业展开合作，产品已获得多家头部客户测试验证。",
+        "tag": "经济",
+        "relevance": "行业：AI/数据方向"
+      }
+    ],
+    "ai": [
+      {
+        "title": "面壁智能发布并开源全双工全模态智能体模型 MiniCPM-o 5.5",
+        "url": "https://aihot.news/items/tvbzozjbetq1x5qccrsou9myx",
+        "date": "2026-12-30",
+        "source": "AIHOT",
+        "desc": "面壁智能发布并开源 MiniCPM-o 5.5，称其为首个原生全双工全模态智能体模型，采用 35B-A3B MoE 架构，将实时视听流、语音表达、深度思考与工具调用统一在同一时间线上，刷新开源全双工全模态 SOTA，为 100B 参数以下最强全模态模型。",
+        "tag": "AI",
+        "relevance": null
+      },
+      {
+        "title": "谷歌披露攻击者窃取 Gemini 4 Hydrogen 和 Carbon 部分代码",
+        "url": "https://aihot.news/items/k9rqtkr4c4kxj6337f2ishzdw",
+        "date": "2026-12-29",
+        "source": "AIHOT",
+        "desc": "谷歌官方披露，2026年12月24日至25日其托管 Gemini 模型的独立云端测试环境遭网络入侵，攻击者利用涉及员工凭据的漏洞获取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个已公开模型的代码副本。",
+        "tag": "AI",
+        "relevance": null
+      }
+    ]
+  },
+  "errors": []
+}
