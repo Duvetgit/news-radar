@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T21:00:02.650271+08:00",
+  "sections": {
+    "politics": [
+      {
+        "title": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
+        "url": "https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
+        "date": "2026-12-28",
+        "source": "中国政府网",
+        "desc": "到2030年，我国公民具备科学素质比例达到22%，各地区、各人群科学素质发展不均衡状况进一步改善，科学素质建设能力持续提升，科普服务体系不断完善，创新文化氛围更加浓厚，科学素质国际交流合作深化拓展，有力支撑高水平科技自立自强。",
+        "tag": "国内政策",
+        "relevance": null
+      },
+      {
+        "title": "美出口管制法案损人害己",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757913.shtml",
+        "date": "2026-12-31",
+        "source": "中新网",
+        "desc": "美国东部时间12月21日，美国国会审议通过《2026年出口管制现代化法案》。这项法案，整合了《硬件技术控制多边协同法案》《人工智能监管法案》《芯片安全法案》《阻止美国人工智能被窃取法案》以及《2018年出口管制改革法》修订法案等内容。",
+        "tag": "国际",
+        "relevance": null
+      }
+    ],
+    "economy": [
+      {
+        "title": "高端光模块出口飙涨超10000%，AI算力硬件全球爆单",
+        "url": "https://www.jiemian.com/article/15512376.html",
+        "date": "2026-12-31",
+        "source": "界面新闻",
+        "desc": "",
+        "tag": "经济",
+        "relevance": "行业：AI/数据方向"
+      },
+      {
+        "title": "海南自贸港药械“零关税”政策落地两年 免税超9000万元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758094.shtml",
+        "date": "2026-12-31",
+        "source": "中新网",
+        "desc": "中新网海口12月31日电 (王子谦 苏丹)海南自贸港药品、医疗器械“零关税”政策自2024年12月31日落地以来，政策效应持续释放。海口海关31日披露，政策实施满两年累计进口“零关税”药械货值6.7亿元，免税超9000万元。",
+        "tag": "经济",
+        "relevance": null
+      }
+    ],
+    "ai": [
+      {
+        "title": "纽约时报报道 SpaceX 用 Claude 回答训练 Grok，Anthropic 封禁后双方仍保持算力合作",
+        "url": "https://aihot.news/items/dg6k2mbxim94urdp4dbep230k",
+        "date": "2026-12-31",
+        "source": "AIHOT",
+        "desc": "据纽约时报采访十余名现职和前 SpaceX 员工并查阅内部备忘录的报道，SpaceX 团队花超过一年对比 Grok 与 Anthropic 模型的回答，有时直接把 Claude 的回复用作 Grok 的训练数据，违反 Anthropic 服务条款；被封后员工改用个人账号和第三方提供商，Anthrop…",
+        "tag": "AI",
+        "relevance": "行业：AI/数据方向"
+      },
+      {
+        "title": "《纽约时报》曝 SpaceX 用 Claude 蒸馏训练 Grok，马斯克否认并放话 Grok 5",
+        "url": "https://aihot.news/items/tepc91h5n666dzo6ax8e66hcm",
+        "date": "2026-12-31",
+        "source": "AIHOT",
+        "desc": "《纽约时报》12 月 30 日报道，SpaceX 工程师过去一年多把 Claude 的回答喂给 Grok 做蒸馏训练，Anthropic 今年 1 月切断其访问权限，员工随后改用个人账号和 Blackbox AI 等第三方服务继续。",
+        "tag": "AI",
+        "relevance": null
+      }
+    ]
+  },
+  "errors": []
+}
